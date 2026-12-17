@@ -1,6 +1,6 @@
 {
   "season": 8,
-  "updated": "2026-12-17T17:59:29.645782+00:00",
+  "updated": "2026-12-17T22:22:07.161468+00:00",
   "videos": [
     {
       "id": "0SXBjYMQgfI",
@@ -31,7 +31,7 @@
       "category": "discussion",
       "when": "1 day ago",
       "description": " ... ബിഗ് ബോസിൽ ആഘോഷിക്കപ്പെട്ടത് ബിഗ് ബോസ് മലയാളം സീസൺ വണ്ണിലാണ് ...",
-      "published": 1797443969645,
+      "published": 1797459727161,
       "approximate": true,
       "source": "YouTube search"
     },
@@ -102,35 +102,13 @@
       "source": "YouTube channel"
     },
     {
-      "id": "FK9LKIV5gHQ",
-      "title": "ഷിജിന്റെ നായികയെ ഒപ്പം നിർത്തി സ്വന്തം നാട്ടിലെത്തി ഷിജിൻ | BiggBoss Malayalam Shijin",
-      "channel": "MainstreamOne Exclusive",
-      "category": "discussion",
-      "when": "2 days ago",
-      "description": " Shijin Bigg Boss | Bigg Boss Malayalam Season 8 | Shijin Family Bigg Boss | Bigg Boss Season 8 | Bigg Boss | Shijin Bigg boss ...",
-      "published": 1797357569645,
-      "approximate": true,
-      "source": "YouTube search"
-    },
-    {
       "id": "JNjnlFXQFYQ",
       "title": "ഞാനും റിയയും ഒന്നാണ്, എയർപോർട്ടിൽ അങ്ങനെ സംഭവിച്ചു പോയി | BiggBoss Malayalam Shijin",
       "channel": "MainstreamOne Exclusive",
       "category": "discussion",
       "when": "2 days ago",
       "description": " Shijin Bigg Boss | Bigg Boss Malayalam Season 8 | Shijin Family Bigg Boss | Bigg Boss Season 8 | Bigg Boss | Shijin Bigg boss ...",
-      "published": 1797357569645,
-      "approximate": true,
-      "source": "YouTube search"
-    },
-    {
-      "id": "NE-zsqLRkug",
-      "title": "നാട്ടുകാർ കോമാളിയെ പോലെ പെരുമാറി ; പെണ്ണിനെ അപമാനിച്ചു വിട്ടു | Shijin Bigg boss malayalam season 8",
-      "channel": "It's me khaiz",
-      "category": "discussion",
-      "when": "2 days ago",
-      "description": " Shijin's Viral Interview with Anjana Nambiar | Bigg Boss Winner's Statements & Airport Drama** Bigg Boss Malayalam Season 8 ...",
-      "published": 1797357569645,
+      "published": 1797373327161,
       "approximate": true,
       "source": "YouTube search"
     },
@@ -141,7 +119,29 @@
       "category": "discussion",
       "when": "2 days ago",
       "description": " Shijin Bigg Boss | Bigg Boss Malayalam Season 8 | Shijin Family Bigg Boss | Bigg Boss Season 8 | Bigg Boss | Shijin Bigg boss ...",
-      "published": 1797357569645,
+      "published": 1797373327161,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
+      "id": "NE-zsqLRkug",
+      "title": "നാട്ടുകാർ കോമാളിയെ പോലെ പെരുമാറി ; പെണ്ണിനെ അപമാനിച്ചു വിട്ടു | Shijin Bigg boss malayalam season 8",
+      "channel": "It's me khaiz",
+      "category": "discussion",
+      "when": "2 days ago",
+      "description": " Shijin's Viral Interview with Anjana Nambiar | Bigg Boss Winner's Statements & Airport Drama** Bigg Boss Malayalam Season 8 ...",
+      "published": 1797373327161,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
+      "id": "EMOc_TTRE1M",
+      "title": "99 ദിവസം, 28 പേർ, ഒരു ട്രോഫി! 🏆 ബിഗ് ബോസ് മലയാളം 8 മുഴുവൻ കഥ | Bigg Boss Malayalam 8 Full Recap",
+      "channel": "Malayalam Buzz",
+      "category": "discussion",
+      "when": "2 days ago",
+      "description": " ബിഗ് ബോസ് മലയാളം സീസൺ 8 — ഒന്നാം ദിവസം മുതൽ ഫിനാലെ രാത്രി വരെ, ...",
+      "published": 1797373327161,
       "approximate": true,
       "source": "YouTube search"
     },
@@ -223,17 +223,6 @@
       "source": "YouTube search"
     },
     {
-      "id": "KAgyDSIg3ak",
-      "title": "Asif Biggboss first runner up Interview Exclusive | #fullframez #asif #biggbossmalayalamseason8",
-      "channel": "Full Framez",
-      "category": "discussion",
-      "when": "2 days ago",
-      "description": " Asif Biggboss first runner up Interview Exclusive | #fullframez #asif #biggbossmalayalamseason8.",
-      "published": 1797329878023,
-      "approximate": true,
-      "source": "YouTube search"
-    },
-    {
       "id": "kmNqDxy-Kfw",
       "title": "BBMS8 | A prize greater than the crown: Fans are stunned!!",
       "channel": "Metrostar Plus",
@@ -300,6 +289,94 @@
       "source": "YouTube search"
     },
     {
+      "id": "jDWtZVzVYa0",
+      "title": "#BBMS8ViralCuts Thank You So Much BiggBoss ..We Miss You\"",
+      "channel": "Asianet",
+      "category": "official",
+      "when": "3 days ago",
+      "description": " Bigg Boss Season 8 || Mon to Fri at 9:30 PM, Sat & Sun at 9 PM || 24x7 JioHotstar #BiggBoss #BBMS8 ...",
+      "published": 1797286927161,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
+      "id": "FK9LKIV5gHQ",
+      "title": "ഷിജിന്റെ നായികയെ ഒപ്പം നിർത്തി സ്വന്തം നാട്ടിലെത്തി ഷിജിൻ | BiggBoss Malayalam Shijin",
+      "channel": "MainstreamOne Exclusive",
+      "category": "discussion",
+      "when": "3 days ago",
+      "description": " Shijin Bigg Boss | Bigg Boss Malayalam Season 8 | Shijin Family Bigg Boss | Bigg Boss Season 8 | Bigg Boss | Shijin Bigg boss ...",
+      "published": 1797286927161,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
+      "id": "KAgyDSIg3ak",
+      "title": "Asif Biggboss first runner up Interview Exclusive | #fullframez #asif #biggbossmalayalamseason8",
+      "channel": "Full Framez",
+      "category": "discussion",
+      "when": "3 days ago",
+      "description": " Asif Biggboss first runner up Interview Exclusive | #fullframez #asif #biggbossmalayalamseason8.",
+      "published": 1797286927161,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
+      "id": "1EVA86eBazo",
+      "title": "ബിഗ് ബോസ് 8 കപ്പ് നേടിയ ഷിജിന് ദുബായ് രാജകുമാരിയുടെ വമ്പൻ സർപ്രൈസ്😱| DUBAI PRINCESS SURPRISE SHIJIN ",
+      "channel": "BIGG BOSS CORNER",
+      "category": "discussion",
+      "when": "3 days ago",
+      "description": " ബിഗ് ബോസ് 8 ന്റെ ഞെട്ടിക്കുന്ന പുതിയ ലിസ്റ്റ്  Bigg Boss Malayalam Season 8 ...",
+      "published": 1797286927161,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
+      "id": "JNyRwqJLp-0",
+      "title": "BB DECODE WITH AKHIL MARAR  | EP 91 | BIGG BOSS #BBMS8 | GINGER MEDIA",
+      "channel": "Ginger Media Entertainments",
+      "category": "discussion",
+      "when": "3 days ago",
+      "description": " BB DECODE WITH AKHIL MARAR | EP 91 | BIGG BOSS #BBMS8 | GINGER MEDIA This Video is Copyright Protected.",
+      "published": 1797286927161,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
+      "id": "JmrLSc0e_6k",
+      "title": "Goutham Sasi’s Reaction to Shijin Winning Bigg Boss Malayalam 8 | BBMS8 ",
+      "channel": "Celespot Media",
+      "category": "discussion",
+      "when": "3 days ago",
+      "description": " Goutham Sasi shares his honest reaction to commoner contestant Shijin winning the Bigg Boss Malayalam Season 8 trophy!",
+      "published": 1797286927161,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
+      "id": "UlOpfyNuCz0",
+      "title": "കപ്പ് അടിച്ചിട്ടും വിഷമം മാറുന്നില്ല ; പുതിയ വീഡിയോയുമായി ഷിജിൻ| Shijin Bigg boss malayalam season 8",
+      "channel": "It's me khaiz",
+      "category": "discussion",
+      "when": "3 days ago",
+      "description": " Shijin Wins Bigg Boss Malayalam Season 8 | Controversial Victory, PR Influence & Akhil Marar's Support** Bigg Boss Malayalam ... ഹായ് അങ്ങനെ ബിഗ് ബോസ് മലയാളം സീസൺ എയറ്റ് അവസാനിച്ചിരിക്കുകയാണ് ...",
+      "published": 1797286927161,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
+      "id": "2-7zZHy6GTw",
+      "title": "കരഞ്ഞുതളർന്ന് ഷിജിന്റെ സഹോദരിയും ആരാധകരും ആരാണ് അകത്ത് കയറിയത്? Bigg Boss Malayalam | Shijin Family",
+      "channel": "Kerala9 com Malayalam News & Entertainment",
+      "category": "discussion",
+      "when": "3 days ago",
+      "description": " ബിഗ് ബോസ് മലയാളം സീസൺ 8 വിജയിയായ ഷിജിന് വേണ്ടി രാപ്പകൽ വോട്ട് ...",
+      "published": 1797286927161,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
       "id": "AxY_YWhWI6M",
       "title": "#LineCutWithAnjanaNambiar \"നേഹയ്ക്ക് മാത്രം അറിയാവുന്ന താഷി \"",
       "channel": "Asianet",
@@ -328,83 +405,6 @@
       "category": "discussion",
       "when": "3 days ago",
       "description": " ബിഗ് ബോസ് 8 ന്റെ ഞെട്ടിക്കുന്ന പുതിയ ലിസ്റ്റ്  Bigg Boss Malayalam Season 8 ...",
-      "published": 1797271169645,
-      "approximate": true,
-      "source": "YouTube search"
-    },
-    {
-      "id": "XZ0NL7LH4Vo",
-      "title": "#BBMS8ViralCuts ബി​ഗ്ബോസ് സീസൺ 8ന്റെ വിജയകിരീടം ചൂടി ഷിജിൻ..",
-      "channel": "Asianet",
-      "category": "official",
-      "when": "3 days ago",
-      "description": " Bigg Boss Season 8 || Mon to Fri at 9:30 PM, Sat & Sun at 9 PM || 24x7 JioHotstar #BiggBoss #BBMS8 ...",
-      "published": 1797271169645,
-      "approximate": true,
-      "source": "YouTube search"
-    },
-    {
-      "id": "jDWtZVzVYa0",
-      "title": "#BBMS8ViralCuts Thank You So Much BiggBoss ..We Miss You\"",
-      "channel": "Asianet",
-      "category": "official",
-      "when": "3 days ago",
-      "description": " Bigg Boss Season 8 || Mon to Fri at 9:30 PM, Sat & Sun at 9 PM || 24x7 JioHotstar #BiggBoss #BBMS8 ...",
-      "published": 1797271169645,
-      "approximate": true,
-      "source": "YouTube search"
-    },
-    {
-      "id": "1EVA86eBazo",
-      "title": "ബിഗ് ബോസ് 8 കപ്പ് നേടിയ ഷിജിന് ദുബായ് രാജകുമാരിയുടെ വമ്പൻ സർപ്രൈസ്😱| DUBAI PRINCESS SURPRISE SHIJIN ",
-      "channel": "BIGG BOSS CORNER",
-      "category": "discussion",
-      "when": "3 days ago",
-      "description": " ബിഗ് ബോസ് 8 ന്റെ ഞെട്ടിക്കുന്ന പുതിയ ലിസ്റ്റ്  Bigg Boss Malayalam Season 8 ...",
-      "published": 1797271169645,
-      "approximate": true,
-      "source": "YouTube search"
-    },
-    {
-      "id": "JmrLSc0e_6k",
-      "title": "Goutham Sasi’s Reaction to Shijin Winning Bigg Boss Malayalam 8 | BBMS8 ",
-      "channel": "Celespot Media",
-      "category": "discussion",
-      "when": "3 days ago",
-      "description": " Goutham Sasi shares his honest reaction to commoner contestant Shijin winning the Bigg Boss Malayalam Season 8 trophy!",
-      "published": 1797271169645,
-      "approximate": true,
-      "source": "YouTube search"
-    },
-    {
-      "id": "JNyRwqJLp-0",
-      "title": "BB DECODE WITH AKHIL MARAR  | EP 91 | BIGG BOSS #BBMS8 | GINGER MEDIA",
-      "channel": "Ginger Media Entertainments",
-      "category": "discussion",
-      "when": "3 days ago",
-      "description": " BB DECODE WITH AKHIL MARAR | EP 91 | BIGG BOSS #BBMS8 | GINGER MEDIA This Video is Copyright Protected.",
-      "published": 1797271169645,
-      "approximate": true,
-      "source": "YouTube search"
-    },
-    {
-      "id": "2-7zZHy6GTw",
-      "title": "കരഞ്ഞുതളർന്ന് ഷിജിന്റെ സഹോദരിയും ആരാധകരും ആരാണ് അകത്ത് കയറിയത്? Bigg Boss Malayalam | Shijin Family",
-      "channel": "Kerala9 com Malayalam News & Entertainment",
-      "category": "discussion",
-      "when": "3 days ago",
-      "description": " ബിഗ് ബോസ് മലയാളം സീസൺ 8 വിജയിയായ ഷിജിന് വേണ്ടി രാപ്പകൽ വോട്ട് ...",
-      "published": 1797271169645,
-      "approximate": true,
-      "source": "YouTube search"
-    },
-    {
-      "id": "UlOpfyNuCz0",
-      "title": "കപ്പ് അടിച്ചിട്ടും വിഷമം മാറുന്നില്ല ; പുതിയ വീഡിയോയുമായി ഷിജിൻ| Shijin Bigg boss malayalam season 8",
-      "channel": "It's me khaiz",
-      "category": "discussion",
-      "when": "3 days ago",
-      "description": " Shijin Wins Bigg Boss Malayalam Season 8 | Controversial Victory, PR Influence & Akhil Marar's Support** Bigg Boss Malayalam ... ഹായ് അങ്ങനെ ബിഗ് ബോസ് മലയാളം സീസൺ എയറ്റ് അവസാനിച്ചിരിക്കുകയാണ് ...",
       "published": 1797271169645,
       "approximate": true,
       "source": "YouTube search"
@@ -520,17 +520,6 @@
       "source": "YouTube search"
     },
     {
-      "id": "A0nVSjJoxnk",
-      "title": "#BBMS8Promo ഗ്രാൻഡ് ഫിനാലെ വേദിയിൽ ഉ​ഗ്രൻ ഡാൻസുമായി ഫെെനൽ ഫെെവ്",
-      "channel": "Asianet",
-      "category": "official",
-      "when": "3 days ago",
-      "description": " BBMS8Promo ഗ്രാൻഡ് ഫിനാലെ വേദിയിൽ ഉ​ഗ്രൻ ഡാൻസുമായി ഫെെനൽ ഫെെവ് Watch 24x7 ...",
-      "published": 1797243478023,
-      "approximate": true,
-      "source": "YouTube search"
-    },
-    {
       "id": "Qh-6ZGbeC9c",
       "title": "#BBMS8ViralCuts \"എന്തിനാ പെെസ എടുത്ത് കൊണ്ട് ഇറങ്ങിയത്? മിന്നുന്നതെല്ലാം പൊന്നല്ല\"",
       "channel": "Asianet",
@@ -548,17 +537,6 @@
       "category": "official",
       "when": "3 days ago",
       "description": " BBMS8ViralCuts \" ആര് പെട്ടി ആകും?\" പെട്ടിക്കുള്ളിൽ കിടന്ന് നർമവുമായി ... ... ശ്രദ്ധിക്കുക ബിഗ് ബോസ് മലയാളം സീസൺ എയറ്റിലെ രണ്ടാമത്തെ റണ്ണർ ...",
-      "published": 1797243478023,
-      "approximate": true,
-      "source": "YouTube search"
-    },
-    {
-      "id": "HjAC137h85A",
-      "title": "വൻ ട്വിസ്റ്റ് നേഹ പുറത്തായി കട്ട കലിപ്പിൽ താശി മീരാ ജാസ്മിൻ വന്നു😱| NEHA EVICTED FROM BIGG BOSS S8",
-      "channel": "BIGG BOSS CORNER",
-      "category": "discussion",
-      "when": "3 days ago",
-      "description": " ബിഗ് ബോസ് 8 ന്റെ ഞെട്ടിക്കുന്ന പുതിയ ലിസ്റ്റ്  Bigg Boss Malayalam Season 8 ...",
       "published": 1797243478023,
       "approximate": true,
       "source": "YouTube search"
@@ -795,6 +773,61 @@
       "source": "YouTube channel"
     },
     {
+      "id": "A0nVSjJoxnk",
+      "title": "#BBMS8Promo ഗ്രാൻഡ് ഫിനാലെ വേദിയിൽ ഉ​ഗ്രൻ ഡാൻസുമായി ഫെെനൽ ഫെെവ്",
+      "channel": "Asianet",
+      "category": "official",
+      "when": "4 days ago",
+      "description": " Bigg Boss Season 8 || Mon to Fri at 9:30 PM, Sat & Sun at 9 PM || 24x7 JioHotstar #BiggBoss #BBMS8 ...",
+      "published": 1797200527161,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
+      "id": "XZ0NL7LH4Vo",
+      "title": "#BBMS8ViralCuts ബി​ഗ്ബോസ് സീസൺ 8ന്റെ വിജയകിരീടം ചൂടി ഷിജിൻ..",
+      "channel": "Asianet",
+      "category": "official",
+      "when": "4 days ago",
+      "description": " Bigg Boss Season 8 || Mon to Fri at 9:30 PM, Sat & Sun at 9 PM || 24x7 JioHotstar #BiggBoss #BBMS8 ...",
+      "published": 1797200527161,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
+      "id": "RKteDe7cC_8",
+      "title": "ലാലേട്ടൻ എത്തി വൻ ട്വിസ്റ്റ് ബിഗ് ബോസ് സീസൺ 8 കപ്പ് തൂക്കി ആസിഫ്😱| ASIF BIGG BOSS S8 WINNER🏆 #bbms8",
+      "channel": "BIGG BOSS CORNER",
+      "category": "discussion",
+      "when": "4 days ago",
+      "description": " ബിഗ് ബോസ് 8 ന്റെ ഞെട്ടിക്കുന്ന പുതിയ ലിസ്റ്റ്  Bigg Boss Malayalam Season 8 ...",
+      "published": 1797200527161,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
+      "id": "GWiW0M1nlsg",
+      "title": "12 മണിക്ക് വോട്ടിംഗ് പൂട്ടി! വിന്നർ ആരെന്ന് ഉറപ്പായി 😱 | Bigg Boss Malayalam Season 8 Final Result",
+      "channel": "Common Man",
+      "category": "discussion",
+      "when": "4 days ago",
+      "description": " ബിഗ് ബോസ് മലയാളം സീസൺ 8 ഗ്രാൻഡ് ഫിനാലെ വോട്ടിംഗ് അവസാനിച്ചപ്പോൾ ... ... ആവേശത്തോടെ ബിഗ് ബോസ് മലയാളം സീസൺ 8 ഗ്രാൻഡ് ഫിനാലെ വോട്ടിംഗ് സമയം ...",
+      "published": 1797200527161,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
+      "id": "HjAC137h85A",
+      "title": "വൻ ട്വിസ്റ്റ് നേഹ പുറത്തായി കട്ട കലിപ്പിൽ താശി മീരാ ജാസ്മിൻ വന്നു😱| NEHA EVICTED FROM BIGG BOSS S8",
+      "channel": "BIGG BOSS CORNER",
+      "category": "discussion",
+      "when": "4 days ago",
+      "description": " ബിഗ് ബോസ് 8 ന്റെ ഞെട്ടിക്കുന്ന പുതിയ ലിസ്റ്റ്  Bigg Boss Malayalam Season 8 ...",
+      "published": 1797200527161,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
       "id": "H5EletNsck4",
       "title": "Bigg Boss Season 8 Title Winner Shijin 😍#BBMS8 #shijin",
       "channel": "Cinema Reels 8888",
@@ -859,39 +892,6 @@
       "published": 1797186738000,
       "approximate": false,
       "source": "YouTube channel"
-    },
-    {
-      "id": "RKteDe7cC_8",
-      "title": "ലാലേട്ടൻ എത്തി വൻ ട്വിസ്റ്റ് ബിഗ് ബോസ് സീസൺ 8 കപ്പ് തൂക്കി ആസിഫ്😱| ASIF BIGG BOSS S8 WINNER🏆 #bbms8",
-      "channel": "BIGG BOSS CORNER",
-      "category": "discussion",
-      "when": "4 days ago",
-      "description": " ബിഗ് ബോസ് 8 ന്റെ ഞെട്ടിക്കുന്ന പുതിയ ലിസ്റ്റ്  Bigg Boss Malayalam Season 8 ...",
-      "published": 1797184769645,
-      "approximate": true,
-      "source": "YouTube search"
-    },
-    {
-      "id": "J5iicIFn4V0",
-      "title": "#BBMS8Promo ബിഗ്ബോസ് മലയാളം സീസൺ 8 വിജയകിരീടം ആര് ചൂടും..? ഇനി കാത്തിരിപ്പിന്റെ മണിക്കൂറുകൾ.!",
-      "channel": "Asianet",
-      "category": "official",
-      "when": "4 days ago",
-      "description": " BBMS8Promo ബിഗ്ബോസ് മലയാളം സീസൺ 8 വിജയകിരീടം ആര് ചൂടും..? ഇനി ... ഇനി ലോക മലയാളികൾ മുഴുവൻ കാത്തിരിക്കുന്ന ബിഗ് ബോസ് മലയാളം സീസൺ ...",
-      "published": 1797184769645,
-      "approximate": true,
-      "source": "YouTube search"
-    },
-    {
-      "id": "5tSlcGCnZ20",
-      "title": "🔥FINALE VOTING RESULT 11 PM😮വോട്ടിങ്ങിൽ വമ്പൻ TWIST🔥ആസിഫ് മുന്നേറുന്നു 😮CUP ഒരാൾ ഉറപ്പിച്ചു  #bbms8",
-      "channel": "BIGGBOSS REVIEW",
-      "category": "discussion",
-      "when": "4 days ago",
-      "description": " biggboss malayalam 8, ,biggboss malayalam 8, bigg boss malayalam 8, bigg boss malayalam 85, bigg boss malayalam 89, bigg ...",
-      "published": 1797184769645,
-      "approximate": true,
-      "source": "YouTube search"
     },
     {
       "id": "Qqj-YjflRwo",
@@ -1070,17 +1070,6 @@
       "source": "YouTube channel"
     },
     {
-      "id": "GWiW0M1nlsg",
-      "title": "12 മണിക്ക് വോട്ടിംഗ് പൂട്ടി! വിന്നർ ആരെന്ന് ഉറപ്പായി 😱 | Bigg Boss Malayalam Season 8 Final Result",
-      "channel": "Common Man",
-      "category": "discussion",
-      "when": "4 days ago",
-      "description": " ബിഗ് ബോസ് മലയാളം സീസൺ 8 ഗ്രാൻഡ് ഫിനാലെ വോട്ടിംഗ് അവസാനിച്ചപ്പോൾ ... ... ആവേശത്തോടെ ബിഗ് ബോസ് മലയാളം സീസൺ 8 ഗ്രാൻഡ് ഫിനാലെ വോട്ടിംഗ് സമയം ...",
-      "published": 1797126747193,
-      "approximate": true,
-      "source": "YouTube search"
-    },
-    {
       "id": "M-CHQMv8tCU",
       "title": "#BBMS8PROMO GRAND FINALE🔥നാളെ നടക്കുന്നത് ഇതാണ് 🔥ഷിജിൻ മുന്നിൽ 🔥Biggboss malayalam 8 grand finale",
       "channel": "BIGGBOSS REVIEW and 2 more",
@@ -1088,6 +1077,61 @@
       "when": "1 day ago",
       "description": " biggboss malayalam 8, ,biggboss malayalam 8, bigg boss malayalam 8, bigg boss malayalam 85, bigg boss malayalam 89, bigg ...",
       "published": 1797124400072,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
+      "id": "voOIcQdAgsc",
+      "title": "#BBMS8Promo \"കഥയിൽ വീണ്ടും ട്വിസ്റ്റ് ..ഹൗസിൽ വീണ്ടും പണപ്പെട്ടി ഡീൽ ..!!",
+      "channel": "Asianet",
+      "category": "official",
+      "when": "5 days ago",
+      "description": " Bigg Boss Season 8 || Mon to Fri at 9:30 PM, Sat & Sun at 9 PM || 24x7 JioHotstar #BiggBoss #BBMS8 ...",
+      "published": 1797114127161,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
+      "id": "vAzo6qRROdA",
+      "title": "What happened live 😵 Bigg Boss Malayalam Season 8 #bbms8 #bbms8uncuts #bbms8promo",
+      "channel": "Ovverdos",
+      "category": "discussion",
+      "when": "5 days ago",
+      "description": " #bbms8 #bbms8updates #bbms8promo #bbms8viralcuts #bbms8live #biggbossmalayalamseason8 #bbm8 #biggbossmalayalam #biggboss8 ...",
+      "published": 1797114127161,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
+      "id": "qOnt2LQLEXY",
+      "title": "What happened in the final live 🤩 Bigg Boss Malayalam Season 8 #bbms8 #bbms8uncuts #bbms8promo",
+      "channel": "Ovverdos",
+      "category": "discussion",
+      "when": "5 days ago",
+      "description": " Bigg boss Malayalam Season 8 #bbms8 #bbms8uncuts #bbms8 #bbms8updates #bbms8promo #bbms8viralcuts #bbms8live ...",
+      "published": 1797114127161,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
+      "id": "J5iicIFn4V0",
+      "title": "#BBMS8Promo ബിഗ്ബോസ് മലയാളം സീസൺ 8 വിജയകിരീടം ആര് ചൂടും..? ഇനി കാത്തിരിപ്പിന്റെ മണിക്കൂറുകൾ.!",
+      "channel": "Asianet",
+      "category": "official",
+      "when": "5 days ago",
+      "description": " BBMS8Promo ബിഗ്ബോസ് മലയാളം സീസൺ 8 വിജയകിരീടം ആര് ചൂടും..? ഇനി ... ഇനി ലോക മലയാളികൾ മുഴുവൻ കാത്തിരിക്കുന്ന ബിഗ് ബോസ് മലയാളം സീസൺ ...",
+      "published": 1797114127161,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
+      "id": "5tSlcGCnZ20",
+      "title": "🔥FINALE VOTING RESULT 11 PM😮വോട്ടിങ്ങിൽ വമ്പൻ TWIST🔥ആസിഫ് മുന്നേറുന്നു 😮CUP ഒരാൾ ഉറപ്പിച്ചു  #bbms8",
+      "channel": "BIGGBOSS REVIEW",
+      "category": "discussion",
+      "when": "5 days ago",
+      "description": " biggboss malayalam 8, ,biggboss malayalam 8, bigg boss malayalam 8, bigg boss malayalam 85, bigg boss malayalam 89, bigg ...",
+      "published": 1797114127161,
       "approximate": true,
       "source": "YouTube search"
     },
@@ -1255,28 +1299,6 @@
       "published": 1797099781000,
       "approximate": false,
       "source": "YouTube channel"
-    },
-    {
-      "id": "voOIcQdAgsc",
-      "title": "#BBMS8Promo \"കഥയിൽ വീണ്ടും ട്വിസ്റ്റ് ..ഹൗസിൽ വീണ്ടും പണപ്പെട്ടി ഡീൽ ..!!",
-      "channel": "Asianet",
-      "category": "official",
-      "when": "5 days ago",
-      "description": " Bigg Boss Season 8 || Mon to Fri at 9:30 PM, Sat & Sun at 9 PM || 24x7 JioHotstar #BiggBoss #BBMS8 ...",
-      "published": 1797098369645,
-      "approximate": true,
-      "source": "YouTube search"
-    },
-    {
-      "id": "vAzo6qRROdA",
-      "title": "What happened live 😵 Bigg Boss Malayalam Season 8 #bbms8 #bbms8uncuts #bbms8promo",
-      "channel": "Ovverdos",
-      "category": "discussion",
-      "when": "5 days ago",
-      "description": " #bbms8 #bbms8updates #bbms8promo #bbms8viralcuts #bbms8live #biggbossmalayalamseason8 #bbm8 #biggbossmalayalam #biggboss8 ...",
-      "published": 1797098369645,
-      "approximate": true,
-      "source": "YouTube search"
     },
     {
       "id": "UHVZyfZy1h0",
@@ -1499,6 +1521,17 @@
       "source": "YouTube channel"
     },
     {
+      "id": "cJkLX51G-bk",
+      "title": "#BBMS8Promo ആസിഫിന്റെയും നേഹയുടെയും സൗഹൃദത്തിൽ വിള്ളൽ വീഴുമോ? പൊട്ടിക്കരഞ്ഞ് നേഹ..",
+      "channel": "Asianet",
+      "category": "official",
+      "when": "6 days ago",
+      "description": " BBMS8Promo ആസിഫിന്റെയും നേഹയുടെയും സൗഹൃദത്തിൽ വിള്ളൽ വീഴുമോ?",
+      "published": 1797027727161,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
       "id": "z7gf3KOGhaQ",
       "title": "#BBMS8UnCuts  \"ഞാൻ നിന്നെയും വിക്കിയിനെയും ആണ് കംപ്ലീറ്റ് ആയിട്ട് കോപ്പി അടിക്കാൻ നോക്കിയത് \"",
       "channel": "Asianet",
@@ -1605,28 +1638,6 @@
       "when": "1 day ago",
       "description": " biggboss malayalam 8, ,biggboss malayalam 8, bigg boss malayalam 8, bigg boss malayalam 85, bigg boss malayalam 89, bigg ...",
       "published": 1797014657503,
-      "approximate": true,
-      "source": "YouTube search"
-    },
-    {
-      "id": "DieFNVC-zrs",
-      "title": "#BBMS8Promo താഷിയും നേഹയും വീണ്ടും കണ്ടുമുട്ടുന്നു..കെട്ടിപ്പുണർന്ന് സ്നേഹം പങ്കുവെച്ച് ഇരുവരും",
-      "channel": "Asianet",
-      "category": "official",
-      "when": "6 days ago",
-      "description": " Bigg Boss Season 8 || Mon to Fri at 9:30 PM, Sat & Sun at 9 PM || 24x7 JioHotstar #BiggBoss #BBMS8 ...",
-      "published": 1797011969645,
-      "approximate": true,
-      "source": "YouTube search"
-    },
-    {
-      "id": "cJkLX51G-bk",
-      "title": "#BBMS8Promo ആസിഫിന്റെയും നേഹയുടെയും സൗഹൃദത്തിൽ വിള്ളൽ വീഴുമോ? പൊട്ടിക്കരഞ്ഞ് നേഹ..",
-      "channel": "Asianet",
-      "category": "official",
-      "when": "6 days ago",
-      "description": " BBMS8Promo ആസിഫിന്റെയും നേഹയുടെയും സൗഹൃദത്തിൽ വിള്ളൽ വീഴുമോ?",
-      "published": 1797011969645,
       "approximate": true,
       "source": "YouTube search"
     },
@@ -1741,35 +1752,24 @@
       "source": "YouTube search"
     },
     {
-      "id": "uQ_dBM8E_MY",
-      "title": "കഷ്ടം തന്നെ ഐശ്വര്യയുടെ കാര്യം പണപ്പെട്ടി എടുക്കാമായിരുന്നു 😞 Bigg Boss",
-      "channel": "BIG BOSS MALLU TALKS",
-      "category": "discussion",
-      "when": "",
-      "description": "Episode 96 Review 10/December/2026\n\nBigg Boss Malayalam Season 8 \n#BBMS8 #BBMS8Agnipariksha",
-      "published": 1796930725000,
-      "approximate": false,
-      "source": "YouTube channel"
-    },
-    {
-      "id": "fHzT9l1iOYI",
-      "title": "#BBMS8PROMO പൊട്ടി കരഞ്ഞ് നോബി 😵നിലീന നോബിയെ വലിച്ചു കീറി 😵ഞെട്ടിക്കുന്ന PROMO നോബി തീർന്നു",
-      "channel": "BIGGBOSS REVIEW",
-      "category": "discussion",
-      "when": "7 days ago",
-      "description": " biggboss malayalam 8, ,biggboss malayalam 8, bigg boss malayalam 8, bigg boss malayalam 85, bigg boss malayalam 89, bigg ...",
-      "published": 1796925569645,
-      "approximate": true,
-      "source": "YouTube search"
-    },
-    {
       "id": "bVFNMkr6fwg",
       "title": "#BBMS8Promo താഷിയും നേഹയും വീണ്ടും കണ്ടുമുട്ടുന്നു..കെട്ടിപ്പുണർന്ന് സ്നേഹം പങ്കുവെച്ച് ഇരുവരും",
       "channel": "Asianet",
       "category": "official",
       "when": "7 days ago",
       "description": " Bigg Boss Season 8 || Mon to Fri at 9:30 PM, Sat & Sun at 9 PM || 24x7 JioHotstar #BiggBoss #BBMS8 ...",
-      "published": 1796925569645,
+      "published": 1796941327161,
+      "approximate": true,
+      "source": "YouTube search"
+    },
+    {
+      "id": "DieFNVC-zrs",
+      "title": "#BBMS8Promo താഷിയും നേഹയും വീണ്ടും കണ്ടുമുട്ടുന്നു..കെട്ടിപ്പുണർന്ന് സ്നേഹം പങ്കുവെച്ച് ഇരുവരും",
+      "channel": "Asianet",
+      "category": "official",
+      "when": "7 days ago",
+      "description": " Bigg Boss Season 8 || Mon to Fri at 9:30 PM, Sat & Sun at 9 PM || 24x7 JioHotstar #BiggBoss #BBMS8 ...",
+      "published": 1796941327161,
       "approximate": true,
       "source": "YouTube search"
     },
@@ -1780,9 +1780,20 @@
       "category": "official",
       "when": "7 days ago",
       "description": " Bigg Boss Season 8 || Mon to Fri at 9:30 PM, Sat & Sun at 9 PM || 24x7 JioHotstar #BiggBoss #BBMS8 ...",
-      "published": 1796925569645,
+      "published": 1796941327161,
       "approximate": true,
       "source": "YouTube search"
+    },
+    {
+      "id": "uQ_dBM8E_MY",
+      "title": "കഷ്ടം തന്നെ ഐശ്വര്യയുടെ കാര്യം പണപ്പെട്ടി എടുക്കാമായിരുന്നു 😞 Bigg Boss",
+      "channel": "BIG BOSS MALLU TALKS",
+      "category": "discussion",
+      "when": "",
+      "description": "Episode 96 Review 10/December/2026\n\nBigg Boss Malayalam Season 8 \n#BBMS8 #BBMS8Agnipariksha",
+      "published": 1796930725000,
+      "approximate": false,
+      "source": "YouTube channel"
     },
     {
       "id": "9gz4YvbuDLE",
@@ -1970,17 +1981,6 @@
       "published": 1796899108000,
       "approximate": false,
       "source": "YouTube channel"
-    },
-    {
-      "id": "AIxBIaMNjwc",
-      "title": "ഐശ്വര്യ ഓടിവന്ന് രാത്രി ഷിജിനോട് പറഞ്ഞത് നോബി എന്നെ ചതിച്ചു #BBMS8 ",
-      "channel": " FRAME MEDIA",
-      "category": "discussion",
-      "when": "3 days ago",
-      "description": " BBMS8.",
-      "published": 1796894028387,
-      "approximate": true,
-      "source": "YouTube search"
     }
   ]
 }
